@@ -11,14 +11,14 @@ Fullstack Web Developer yang berfokus pada pengembangan aplikasi web yang andal�
 | :--- | :--- |
 | **Backend** | PHP, Laravel, REST API, Sanctum, Passport (OAuth2), Zod |
 | **Frontend** | TypeScript, JavaScript, Vue.js, Nuxt, Tailwind CSS, Vuetify |
-| **Basis Data** | MySQL (Skema Relasional, Transaksi, Trigger) |
-| **Pengujian & Perkakas** | PHPUnit, Vite, pnpm, Git, Postman, Nginx |
+| **Basis Data** | MySQL,postgresql |
+| **Lainnya** | PHPUnit, Vite, pnpm, Git, Postman, Nginx |
 
 ## Proyek Pilihan
 
 ### 1. Clarista Homestay — Sistem Reservasi & Operasional
 Sistem reservasi dan manajemen *front-desk* berarsitektur terpisah (*decoupled*) yang dibangun dengan **Laravel 12**, **Vue 3**, dan **MySQL**.
-- Mencegah *overbooking* dan *race condition* kuota promo menggunakan `DB::transaction` dengan *pessimistic locking* (`lockForUpdate`), terverifikasi melalui 24 *feature test* PHPUnit.
+- Mencegah *overbooking* dan *race condition* menggunakan `DB::transaction` dengan *pessimistic locking* (`lockForUpdate`).
 - Mengembangkan ketersediaan kamar dinamis hingga level unit fisik, siklus *check-in/check-out* dan *housekeeping*, penjadwalan pembatalan pesanan kedaluwarsa otomatis, penggunaan ULID, serta ekspor laporan keuangan PDF.
 - Repositori: [Backend API](https://github.com/brianbagas/ta_backend_clarista) · [Frontend SPA](https://github.com/brianbagas/ta_fe_clarista)
 
