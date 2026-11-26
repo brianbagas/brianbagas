@@ -23,8 +23,7 @@ Sistem reservasi dan manajemen *front-desk* berarsitektur terpisah (*decoupled*)
 - Repositori: [Backend API](https://github.com/brianbagas/ta_backend_clarista) · [Frontend SPA](https://github.com/brianbagas/ta_fe_clarista)
 
 ### 2. brianbagas.my.id — Situs Portofolio
-Situs portofolio *skills-first* berbasis *Static Site Generation* (SSG) yang dibangun dengan **Nuxt 4**, **TypeScript**, **Tailwind CSS v4**, dan **Zod**, serta dijalankan di atas **Nginx**.
-- Menerapkan validasi *environment variable* ketat tanpa nilai *fallback* (*fail-fast*) menggunakan Zod dan lapisan akses data berbasis *Repository Pattern* agar siap dimigrasi ke basis data.
+Situs portofolio yang dibangun dengan **Nuxt 4**, **TypeScript**, **Tailwind CSS v4**, dan **Zod**, serta dijalankan di atas **Nginx**.
 - Situs aktif: [brianbagas.my.id](https://brianbagas.my.id)
 
 ### 3. Atma Jogja Rental (AJR) — Sistem Armada & Penyewaan
